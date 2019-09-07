@@ -17,7 +17,8 @@
 
 ## Q. 패치 후 창고 탭 이동 기능이 창고 위에서만 작동합니다.
 > POE 3.8 이후 Ctrl+Wheel 창고 탭 이동 기능을 기본 지원하기에 꺼 두었습니다.
-<br화면 어디서든 가능하게 하려면 옵션 파일 "ctrl_wheel":false 항목을 "ctrl_wheel":true 로 바꿔 적으면 됩니다.
+<br>화면 어디서든 작동하게 하려면 데이타 폴더의 Config.txt 파일을 열고
+<br>"ctrl_wheel":false 항목을 "ctrl_wheel":true 로 바꿔 적으면 됩니다.
 <br>(창고 탭 이동 기능은 관리자 모드로 실행하셔야 작동 합니다)
 <br>
 
