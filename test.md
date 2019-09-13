@@ -1,6 +1,7 @@
 명령 프롭프트 (cmd) 창을 엽니다.
 
 아래 처럼 치고 엔터
+
 C:\Windows\Microsoft.NET\Framework64\v2.0.50727\ldr64 query
 
 그럼 이런 값이 나오는데
