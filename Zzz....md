@@ -3,7 +3,7 @@ Do you want to view information about this issue?”
 
 이런 에러가 뜰때?
 
-명령 프롬프트 (cmd) 창을 엽니다. (관리자로 실행 필수)
+명령 프롬프트 (cmd) 창을 엽니다. (관리자 모드로 실행 필수)
 
 아래 처럼 치고 엔터
 
