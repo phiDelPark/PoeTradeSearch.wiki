@@ -22,3 +22,7 @@ C:\Windows\Microsoft.NET\Framework64\v2.0.50727\ldr64 set64
 끝에 [?] 가 1 이면 아래 처럼 치고 엔터
 
 C:\Windows\Microsoft.NET\Framework64\v2.0.50727\ldr64 SetWow
+
+-------------------------------------------------------------
+
+출처: [Have I lost My Mind! “This application could not be started...”](https://digitalbamboo.wordpress.com/2015/07/21/have-i-lost-my-mind-this-application-could-not-be-started-do-you-want-to-view-information-about-this-issue/)
