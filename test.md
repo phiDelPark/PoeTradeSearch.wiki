@@ -11,7 +11,7 @@ C:\Windows\Microsoft.NET\Framework64\v2.0.50727\ldr64 query
 
 그럼 아래와 같은 값이 나오는데...
 
-Current status is: 0x0000000?  >>  ? 값은 0 또는 1 이다.
+Current status is: 0x0000000?    >>>    ? 값은 0 또는 1 이다.
 
 -------------------------------------------------------------
 
