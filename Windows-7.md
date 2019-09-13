@@ -4,7 +4,7 @@
 
 [.NET Framework 4.7.2 오프라인 설치 관리자](https://support.microsoft.com/ko-kr/help/4054530/microsoft-net-framework-4-7-2-offline-installer-for-windows)<br>
 위 링크를 클릭해 사용 운영체제 버전에 맞는 설치 파일을 받아 설치하세요.<br>
-(만일을 대비해 이전 버전은 삭제 해주시고 설치 후 상황에 따라 재부팅이 필요할 수 있습니다)
+(이전 버전이 설치되 있다면 삭제 해주시고 설치 후 상황에 따라 재부팅이 필요할 수 있습니다)
 
 ## .NET Framework 4.7.2 설치 오류 해결 방법
 
