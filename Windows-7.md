@@ -1,0 +1,11 @@
+## 윈도우 7 에서 실행이 Framework 버전이 낮아 실행이 안될 경우
+
+[.NET Framework 4.7.2 오프라인 설치 관리자](https://support.microsoft.com/ko-kr/help/4054530/microsoft-net-framework-4-7-2-offline-installer-for-windows) < 이 링크를 클릭해 사용 운영체제에 맞는 버전을 설치하세요.
+
+## .NET Framework 4.7.2 설치 오류 해결 방법
+
+간혹 설치중 차단 문제가 발생했다며 설치가 안되는 경우가 있을 수 있습니다. 그럴땐...<br>
+아래 사용 운영체제에 맞는 버전 패치를 먼저 설치하신 후 재부팅 하시고 다시 설치하시면 됩니다.
+
+Windows 7 SP1 x86 (32비트)   : (http://go.microsoft.com/fwlink/?LinkId=848159)<br>
+Windows 7 SP1 x64 (64비트)   : (http://go.microsoft.com/fwlink/?LinkId=848158) 
