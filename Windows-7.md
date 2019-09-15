@@ -3,7 +3,7 @@
 ## 윈도우 7 에서 Framework 버전이 낮아 실행이 안될 경우
 
 [.NET Framework 설치 관리자](https://dotnet.microsoft.com/download/dotnet-framework)<br>
-위 링크를 클릭해 사용 운영체제 버전에 맞는 `Runtime` 설치 파일을 받아 설치하세요.<br>
+위 링크를 클릭해 사용 운영체제 버전에 맞는 최신 `런타임(Runtime)` 설치 파일을 받아 설치하세요.<br>
 (이전 버전이 설치되 있다면 삭제 해주시고 설치 후 상황에 따라 재부팅이 필요할 수 있습니다)
 
 ## .NET Framework 4.7.2 설치 오류 해결 방법
