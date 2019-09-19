@@ -1,6 +1,6 @@
 작성중...
 
-PoeTradeSearchData<br>
+**PoeTradeSearchData**<br>
  -- CSV<br>
  -- -- en<br>
  -- -- -- BaseItemTypes.csv<br>
