@@ -17,6 +17,6 @@
 `PoeTradeSearch.exe -CreateDatabase`
 
 최신 데이터가 필요할때는 이런식으로 최신 데이터를 다시 만들어주면 된다.<br>
-(최신 데이터 교체 후 버전 체크를 위해 [Config.txt > data_version] 에 POE 버전을 써주자)
+(최신 데이터 교체 후 [Config.txt > data_version] POE 버전 체크를 위해 적어놓으면 된다)<br>
 
 ## 최신 POE 데이터 CSV 파일을 얻는법 (작성중...)
