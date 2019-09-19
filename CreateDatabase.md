@@ -1,12 +1,12 @@
 작성중...
 
-PoeTradeSearchData
- -- CSV
- -- -- en
- -- -- -- BaseItemTypes.csv
- -- -- -- Prophecies.csv
- -- -- -- Words.csv
- -- -- ko
- -- -- -- BaseItemTypes.csv
- -- -- -- Prophecies.csv
- -- -- -- Words.csv
+PoeTradeSearchData<br>
+ -- CSV<br>
+ -- -- en<br>
+ -- -- -- BaseItemTypes.csv<br>
+ -- -- -- Prophecies.csv<br>
+ -- -- -- Words.csv<br>
+ -- -- ko<br>
+ -- -- -- BaseItemTypes.csv<br>
+ -- -- -- Prophecies.csv<br>
+ -- -- -- Words.csv<br>
