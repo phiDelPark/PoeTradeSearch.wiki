@@ -1,5 +1,3 @@
-작성중...
-
 **PoeTradeSearchData/**<br>
  --- csv/<br>
  --- --- en/<br>
@@ -17,3 +15,5 @@
 `PoeTradeSearch.exe -CreateDatabase`
 
 최신 데이터가 필요할때는 이런식으로 최신 데이터를 다시 만들어주면 된다.
+
+# 최신 POE 데이터 CSV 파일을 얻는법 (작성중...)
