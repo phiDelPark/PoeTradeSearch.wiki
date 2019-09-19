@@ -1,7 +1,7 @@
 작성중...
 
 **PoeTradeSearchData/**<br>
- --- CSV/<br>
+ --- csv/<br>
  --- --- en/<br>
  --- --- ---  BaseItemTypes.csv<br>
  --- --- ---  Prophecies.csv<br>
