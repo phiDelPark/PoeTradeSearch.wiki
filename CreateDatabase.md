@@ -10,3 +10,6 @@
  --- --- ---  BaseItemTypes.csv<br>
  --- --- ---  Prophecies.csv<br>
  --- --- ---  Words.csv<br>
+
+
+PoeTradeSearch.exe -CreateDatabase
