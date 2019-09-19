@@ -1,4 +1,4 @@
-## 최신 POE 데이터를 직접 교체하는법
+## 최신 POE 데이터를 직접 교체하는법 (준비중...)
 
 **PoeTradeSearchData/**<br>
  --- csv/<br>
