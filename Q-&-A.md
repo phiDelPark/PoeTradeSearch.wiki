@@ -38,7 +38,7 @@
 <br><br>그리고 최근 밝힌 원인으로 윈도우 10 (1903) 업데이트 KB4515384 가 문제인 경우가 있습니다.
 <br>KB4515384 업데이트 후 일부 프로그램과 충돌이 일어난다고 하니 다른 프로그램은 모두 종료 후 확인해보세요.
 <br>해외 사이트에선 KB4515384 이 패치로 각종 버그가 발생한다며 삭제를 권하기도 합니다.
-<br>일단 누적 업데이트 KB4515384 를 삭제해보세요. [이 문제에 대한 참고 사이트](https://www.windowscentral.com/how-fix-start-menu-and-search-after-installing-kb4515384-windows-10)
+<br>누적 업데이트 KB4515384 의 삭제 방법은 다음을 참고해보세요. [이 문제에 대한 참고 사이트](https://www.windowscentral.com/how-fix-start-menu-and-search-after-installing-kb4515384-windows-10)
 <br>다시 설치가능하니 시도해보세요. 참고로 이 두번째 경우는 일부에서만 발생하는거 같습니다. 
 <br>
 
