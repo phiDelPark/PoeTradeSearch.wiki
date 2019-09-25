@@ -53,3 +53,6 @@
 <br>"server_redirect":false 항목을 찾아 "server_redirect":true 로 바꾸십시요.
 <br>(이도 안되면 최후에 방법은 윈도우 새로 설치 후 POE 만 설치하고 확인 해보는수밖에 없네요)
 <br>
+
+## Q. This application could not be started...
+> https://github.com/phiDelPark/PoeTradeSearch/wiki/This-application-could-not-be-started
