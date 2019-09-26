@@ -54,7 +54,8 @@
 > 가장많은 원인으로는 오진율이 높은 백신을 사용해 발생하는 문제일 가능성이 큽니다.
 <br>사용중인 백신에서 예외처리 해주시고 POE 외 다른 프로그램도 일단 꺼보세요.
 <br><br>위 방법으로도 해결이 안되면 차선책은 있습니다. 데이타 폴더의 Config.txt 파일을 열고 
-<br>"server_redirect":false 항목을 찾아 "server_redirect":true 로 바꾸십시요.
+<br>"server_timeout":5, 항목을 찾아 5 를 0으로 바꿔보세요. (아래 방법은 이게 안되면 사용)
+<br>위 방법이 안된다면 "server_redirect":false 항목을 찾아 false 를 true 로 바꿔보세요.
 <br>(이도 안되면 최후에 방법은 윈도우 새로 설치 후 POE 만 설치하고 확인 해보는수밖에 없네요)
 <br>
 
