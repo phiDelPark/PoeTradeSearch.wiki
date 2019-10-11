@@ -4,10 +4,12 @@
  --- csv/<br>
  --- --- en/<br>
  --- --- ---  BaseItemTypes.csv<br>
+ --- --- ---  MonsterVarieties.csv<br>
  --- --- ---  Prophecies.csv<br>
  --- --- ---  Words.csv<br>
  --- ---  ko/<br>
  --- --- ---  BaseItemTypes.csv<br>
+ --- --- ---  MonsterVarieties.csv<br>
  --- --- ---  Prophecies.csv<br>
  --- --- ---  Words.csv<br>
 
