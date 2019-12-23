@@ -21,9 +21,8 @@
 | \ = 220   | = = 187 |        |        | NUM_/ = 111 | ↓ = 40      |
 
 
-
+<br>
 ### 예제) 기본 작동키인 Ctrl+C 를 Ctrl+T 로 변경하려면?
 > 데이타 폴더의 Config.txt 파일을 열고 아래 항목을 찾습니다.
 <br>{"keycode":0,"ctrl":true,"value":"{Run}","Detail":"작동키 ...
 <br>여기서 "keycode":0 을 "keycode":84 로 바꿔 적으면 됩니다. (T = 84)
-<br>
