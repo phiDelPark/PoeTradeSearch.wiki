@@ -1,7 +1,7 @@
 1. 프로그램 실행하기<br>
 ![](https://user-images.githubusercontent.com/19373494/71345716-76241b80-25a9-11ea-8929-168856caea9f.png)
 
-2. Windoes의 PC 보호 (정책상 첫 실행시 뜨는 창으로 한번만 해주면됨)<br>
+2. Windows의 PC 보호 (정책상 첫 실행시 뜨는 창으로 한번만 해주면됨)<br>
 ![](https://user-images.githubusercontent.com/19373494/71345717-76241b80-25a9-11ea-9fd5-14f28dee8ddb.png)
 
 3. 이 화면 역시 정책상 뜨는 창으로 [예] 누르면 됨<br>
