@@ -7,7 +7,7 @@
 3. 이 화면 역시 정책상 뜨는 창으로 [예] 누르면 됨<br>
 ![](https://user-images.githubusercontent.com/19373494/71345718-76bcb200-25a9-11ea-8063-4ba8c8c8515a.png)
 
-4. 프로그램이 잘 실행된 모습<br>
+4. 프로그램이 잘 실행된 모습 (참고로 이게 안나오거나 바로 꺼지면 Q & A 참고)<br>
 ![](https://user-images.githubusercontent.com/19373494/71345719-76bcb200-25a9-11ea-8909-dd8a092421a8.png)
 
 5. 프로그램을 종료 하려면...<br>
