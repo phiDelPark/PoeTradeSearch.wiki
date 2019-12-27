@@ -1,4 +1,4 @@
-1. 압축을 풀고 프로그램 실행하기<br>
+1. 프로그램 실행하기 (압축은 꼭 풀어야함)<br>
 ![](https://user-images.githubusercontent.com/19373494/71345716-76241b80-25a9-11ea-8929-168856caea9f.png)
 
 2. Windows의 PC 보호 (정책상 첫 실행시 뜨는 창으로 한번만 해주면됨)<br>
