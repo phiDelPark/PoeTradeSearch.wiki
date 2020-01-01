@@ -1,12 +1,12 @@
 ## 이 프로그램의 다운로드 및 실행 방법<br><br>
 
-**1. 첫 페이지 상단에 [releases] 탭 메뉴를 눌러 첫번쨰 파일을 다운로드 한다.**<br>
+**1. 첫 페이지 상단에 [releases] 탭 메뉴를 눌러 첫번쨰 파일만 다운로드**<br>
 ![](https://user-images.githubusercontent.com/19373494/71643072-b137f480-2cf7-11ea-8cfe-82596419439b.png)
 
-**2. 다운받은 7z 파일의 압축을 압축 해제 프로그램으로 해제한다.**<br>
+**2. 다운받은 7z 파일을 압축 해제 프로그램으로 해제**<br>
 ![](https://user-images.githubusercontent.com/19373494/71643034-45ee2280-2cf7-11ea-8286-cbf8b905107a.png)
 
-**3. 해제한 폴더에 들어가서 이 프로그램의 exe 파일을 실행한다.**<br>
+**3. 해제한 폴더에 들어가서 이 프로그램의 exe 파일을 실행**<br>
 ![](https://user-images.githubusercontent.com/19373494/71345716-76241b80-25a9-11ea-8929-168856caea9f.png)
 
 **4. Windows의 PC 보호 (정책상 첫 실행시 뜨는 창으로 한번만 해주면됨)**<br>
