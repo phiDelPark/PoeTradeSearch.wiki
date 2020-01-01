@@ -18,5 +18,5 @@
 **6. 프로그램이 잘 실행된 모습 (참고로 이게 안나오거나 바로 꺼지면 [Q-&-A](https://github.com/phiDelPark/PoeTradeSearch/wiki/Q-&-A) 참고)**<br>
 ![](https://user-images.githubusercontent.com/19373494/71345719-76bcb200-25a9-11ea-8909-dd8a092421a8.png)
 
-**7. 프로그램을 종료 하려면...트레이 아이콘 우클릭**<br>
+**7. 프로그램을 종료 하려면... 트레이 아이콘 우클릭**<br>
 ![](https://user-images.githubusercontent.com/19373494/71345720-76bcb200-25a9-11ea-8421-93d9ac542a0a.png)
