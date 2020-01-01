@@ -3,7 +3,7 @@
 **1. 첫 페이지 상단에 [releases] 탭 메뉴를 눌러 첫 번쨰 파일만 다운로드**<br>
 ![](https://user-images.githubusercontent.com/19373494/71643173-56070180-2cf9-11ea-805e-cd680c9af4c7.png)
 
-**2. 다운받은 .7z 파일을 압축 해제 프로그램으로 해제 (반디집 또는 7z)**<br>
+**2. 다운받은 .7z 파일을 압축 해제 프로그램으로 해제 (반디집 또는 7-Zip)**<br>
 ![](https://user-images.githubusercontent.com/19373494/71643034-45ee2280-2cf7-11ea-8286-cbf8b905107a.png)
 
 **3. 해제한 폴더에 들어가서 이 프로그램의 exe 파일을 실행**<br>
