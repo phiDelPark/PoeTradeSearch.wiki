@@ -1,7 +1,7 @@
 ## 이 프로그램의 다운로드 및 실행 방법<br><br>
 
 **1. 첫 페이지 상단에 [releases] 탭 메뉴를 눌러 첫번쨰 파일만 다운로드**<br>
-![](https://user-images.githubusercontent.com/19373494/71643072-b137f480-2cf7-11ea-8cfe-82596419439b.png)
+![](https://user-images.githubusercontent.com/19373494/71643173-56070180-2cf9-11ea-805e-cd680c9af4c7.png)
 
 **2. 다운받은 7z 파일을 압축 해제 프로그램으로 해제**<br>
 ![](https://user-images.githubusercontent.com/19373494/71643034-45ee2280-2cf7-11ea-8286-cbf8b905107a.png)
