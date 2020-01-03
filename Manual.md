@@ -3,7 +3,7 @@
 
 ### 사용:
 * 인게임 아이템 위에서 Ctrl+C 하면 검색창이 뜹니다.
-* (이 프로그램의 다운로드 및 실행 방법 [더 자세히 보기](https://github.com/phiDelPark/PoeTradeSearch/wiki/How-to-run-a-program))
+* (이 프로그램의 다운로드 및 실행 방법 [더 자세히 보기↗](https://github.com/phiDelPark/PoeTradeSearch/wiki/How-to-run-a-program))
 
 ### 종료:
 * 트레이 아이콘을 우클릭 하시면 됩니다.
