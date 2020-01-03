@@ -7,6 +7,7 @@
 ![](https://user-images.githubusercontent.com/19373494/71643034-45ee2280-2cf7-11ea-8286-cbf8b905107a.png)
 
 **3. 해제한 폴더에 들어가서 이 프로그램의 exe 파일을 실행**<br>
+... (단축키나 창고휠 기능을 사용하려면 관리자 권한으로 실행)<br>
 ![](https://user-images.githubusercontent.com/19373494/71643310-60c29600-2cfb-11ea-8633-34ceef8d6177.png)
 
 **4. Windows의 PC 보호 (정책상 첫 실행시 뜨는 창으로 한번만 해주면됨)**<br>
