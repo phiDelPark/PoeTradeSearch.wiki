@@ -23,14 +23,14 @@
 * ``관리자 모드``로 실행 후 인게임 창고를 열고 ``ctrl + wheel``로 사용합니다.
 
 ### 그외 옵션들:
-        "league":"Standard",        // 리그 선택 ["Metamorph", "Hardcore Metamorph"]
-        "server":"ko",              // 기본 검색 서버 ["ko", "en"]
-        "search_by_type":false,     // 기본 검색시 이름이 아닌 유형으로 검색 [true, false]
-        "search_before_day":7,      // 해당일 전 날로 검색 [0, 1, 3, 7, 14] 값 중에서 선택
-        "search_price_min":0,       // 검색 최소 값 (단위는 카오스 오브입니다, 0 은 모두 검색)
-        "search_price_count":20,    // 검색 목록 수 (20의 배수이고 최대 80, 수가 많을수록 느려짐)
-        "auto_check_unique":true,   // 유니크 아이템은 기본적으로 옵션 모두 선택 [true, false]
-        "auto_select_pseudo":true,  // 유사 옵션이 가능하면 유사로 자동 선택 [true, false]
-        "auto_select_corrupt":"",   // 검색시 선택한 타락 옵션으로 검색 ["all", "no", "yes"]
-        "check_updates":true,       // 시작시 최신 버전 체크 [true, false]
-        "ctrl_wheel":false          // 창고 Ctrl+Wheel 이동 (전체 위치에서 가능) [true, false]
+        "league":"Standard",       // 리그 선택 ["Metamorph", "Hardcore Metamorph"]
+        "server":"ko",             // 기본 검색 서버 ["ko", "en"]
+        "search_by_type":false,    // 기본 검색시 이름이 아닌 유형으로 검색 [true, false]
+        "search_before_day":7,     // 해당일 전 날로 검색 [0, 1, 3, 7, 14] 값 중에서 선택
+        "search_price_min":0,      // 검색 최소 값 (단위는 카오스 오브입니다, 0 은 모두 검색)
+        "search_price_count":20,   // 검색 목록 수 (20의 배수이고 최대 80, 수가 많을수록 느려짐)
+        "auto_check_unique":true,  // 유니크 아이템은 기본적으로 옵션 모두 선택 [true, false]
+        "auto_select_pseudo":true, // 유사 옵션이 가능하면 유사로 자동 선택 [true, false]
+        "auto_select_corrupt":"",  // 검색시 선택한 타락 옵션으로 검색 ["all", "no", "yes"]
+        "check_updates":true,      // 시작시 최신 버전 체크 [true, false]
+        "ctrl_wheel":false         // 창고 Ctrl+Wheel 이동 (전체 위치에서 가능) [true, false]
