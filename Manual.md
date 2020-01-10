@@ -37,7 +37,7 @@
 
 ### 그외 옵션들:
         "league":"Standard",       // 리그 선택 ["Metamorph", "Hardcore Metamorph"]
-        "server":"ko",             // 기본 검색 서버 ["ko", "en", "auto"]
+        "server":"ko",             // 기본 검색 서버 (이름도 설정에 따름) ["ko", "en", "auto"]
         "search_by_type":false,    // 기본 검색시 이름이 아닌 유형으로 검색 [true, false]
         "search_before_day":7,     // 해당일 전 날로 검색 [0, 1, 3, 7, 14] 값 중에서 선택
         "search_price_min":0,      // 검색 최소 값 (단위는 카오스 오브입니다, 0 은 모두 검색)
