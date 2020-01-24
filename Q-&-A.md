@@ -59,4 +59,4 @@
 <br>
 
 ## Q. This application could not be started...
-> https://github.com/phiDelPark/PoeTradeSearch/wiki/This-application-could-not-be-started
+> https://github.com/phiDelPark/PoeTradeSearch/wiki/%E3%85%A1-This-application-could-not-be-started
