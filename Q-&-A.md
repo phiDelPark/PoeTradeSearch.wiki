@@ -1,7 +1,7 @@
 ## Q. 현재 리그를 스탠다드 혹은 하드코어로 바꾸고 싶습니다.
 > 데이타 폴더의 Config.txt 파일을 열고 "league":"현재 리그 영문명" 항목을 찾아 
 <br>"현재 리그 영문명" 을 "원하는 리그 영문명" 으로 바꿔 주시면됩니다. 
-<br>(스탠다드로 변경하기 예: "league":"Standard")
+<br>(변경예: "league":"Standard" 또는 "league":"Hardcore Delirium")
 <br>
 
 ## Q. 단축키 사용은 관리자로 실행하라는데 어떻게 하나요?
