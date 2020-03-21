@@ -34,7 +34,7 @@
 <br>값을 "auto_select_bytype":"Weapons,Armours" 라고 입력하면됩니다.
 <br>
 
-## Q. 창고 휠 이동 기능이 패치 후 인벤토리 위에서 작동을 안합니다.
+## Q. 창고 휠 이동 기능이 인벤토리 위에서 작동을 안합니다.
 > POE 3.8 이후 Ctrl+Wheel 창고 탭 이동 기능을 기본 지원하기에 이 기능을 꺼 두었습니다.
 <br>그 이전 처럼 화면 어디서든 작동되길 원하면 데이타 폴더의 Config.txt 파일을 열고
 <br>"ctrl_wheel":false 항목의 `false` 를 `true` 로 바꿔 적으시면 됩니다.
