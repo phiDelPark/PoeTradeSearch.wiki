@@ -46,6 +46,6 @@
         "auto_check_totalres":true,// 저항 옵션의 경우 총 합산 검색 자동 체크 [true, false]
         "auto_select_pseudo":true, // 유사 옵션이 가능하면 유사로 자동 선택 [true, false]
         "auto_select_corrupt":"",  // 검색시 선택한 타락 옵션으로 검색 ["all", "no", "yes"]
-        "auto_select_bytype":"",   // 아이템 유형으로 검색 (예: "Weapons,Armours,Rings,Amulets,Belts")
+        "auto_select_bytype":"",   // 아이템 유형 검색 (예: "Weapons,Armours,Rings,Amulets,Belts")
         "check_updates":true,      // 시작시 최신 버전 체크 [true, false]
         "ctrl_wheel":false         // 창고 Ctrl+Wheel 이동 (전체 위치에서 가능) [true, false]
