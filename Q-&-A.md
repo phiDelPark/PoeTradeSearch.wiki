@@ -11,11 +11,6 @@
 <br>(참고로 다른 키로도 작동하는건 같이 사용중인 프로그램중에 원인이 있습니다)
 <br>
 
-## Q. 영문 이름을 먼저 표시하고 싶습니다.
-> 데이타 폴더의 Config.txt 파일을 열고 "server":"ko" 를 "server":"en" 으로 바꿔 주세요.
-<br>(참고로 "auto" 로 바꾸면 아이템 이름에 따라 한/영 이 자동 선택됩니다)
-<br>
-
 ## Q. 무기와 방어구는 아이템 유형으로만 검색하고 싶습니다.
 > 데이타 폴더의 Config.txt 파일을 열고 "auto_select_bytype":"" 찾습니다.
 <br>값을 "auto_select_bytype":"Weapons,Armours" 라고 입력하면됩니다.
