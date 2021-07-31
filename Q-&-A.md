@@ -13,8 +13,8 @@
 
 ## Q. 무기와 방어구는 아이템 유형으로만 검색하고 싶습니다.
 > 데이타 폴더의 Config.txt 파일을 열고 "auto_select_bytype":"" 찾습니다.
-<br>값을 "auto_select_bytype":"weapon,armour,accessory" 라고 입력하면됩니다.
-<br>
+<br>값은 설정 폴더 Parser.txt > category > id 부분을 참고하세요.
+<br> 예: "auto_select_bytype":"armour.chest,armour.boots,weapon.twosword"
 
 ## Q. 갑자기 잘되던 창고 휠 이동 기능이 작동하질 않습니다.
 > 장시간 해당 기능을 쓰질 않으면 가끔 윈도우에서 끊어버리는 경우가 있습니다. (윈버그?)
