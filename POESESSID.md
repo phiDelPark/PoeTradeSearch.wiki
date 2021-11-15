@@ -9,7 +9,7 @@
 
 ![001](https://user-images.githubusercontent.com/19373494/139766605-4c67afdd-8726-4840-a821-b1983ff78989.png)
 
-![002](https://user-images.githubusercontent.com/19373494/141729253-ea76df34-5804-437e-82f5-4d4aa08cad67.png)
+![002](https://user-images.githubusercontent.com/19373494/141729553-75d15373-cf85-4308-8958-479b51314308.png)
 
 # 엣지 브라우저에서 POESESSID 가져오기
 
