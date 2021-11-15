@@ -1,4 +1,4 @@
-![PoeTradeSearch](https://user-images.githubusercontent.com/19373494/72129641-60409400-33ba-11ea-8632-86c8f4cfdc70.jpg)
+![PoeTradeSearch](https://user-images.githubusercontent.com/19373494/141730698-0488ed26-536a-4057-ae70-0cf370e55305.jpg)
 
 ### 프로그램 빨강 박스 설명:
  1. 현재 리그 (리그 변경은 설정 화면에서 가능)
